@@ -27,7 +27,12 @@ Organizei e estruturei a documentação técnica completa, além de desenvolver 
 - Infraestrutura de TI
 - Redes de Computadores
 - Documentação Técnica
-- Segurança da Informação
+- Organização e Arquitetura de Computadores
+- Internet das Coisas(IOT)
+- Sistemas Operacionais
+- Trabalho em Equipe
+- Atenção aos Detalhes
+- Organização 
 - Análise e Prevenção de Riscos
 - Monitoramento e Controle de Acesso
 
