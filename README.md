@@ -1,45 +1,18 @@
-# 🖥️ Documentação de Data Center – Infraestrutura de TI
+# Documentação Técnica – Infraestrutura de Data Center
 
-Parte da Segurança:
-https://docs.google.com/document/d/1YPfcAn46-XwXYGeunQuOzbgQxo3Aa2adGHH4pQptwsY/edit?usp=drivesdk
+**Período:** 1º Semestre de Ciência da Computação (Fev/2025 – Jul/2025)
 
-Documentação Completa: https://drive.google.com/file/d/1On1PCTls3djC4xbRiA9jR46tgdjYmbE0/view?usp=sharing&usp=embed_facebook
+## Sobre o Projeto
+Projeto acadêmico em equipe focado na organização e documentação técnica da infraestrutura de um Data Center.
 
-## 📌 Sobre o Projeto
+## Minha Atuação
+* **Análise e Pesquisa:** Levantamento de riscos e estudo de soluções para a segurança do ambiente.
+* **Segurança Física:** Documentação de medidas de proteção, monitoramento e controle de acesso ao local.
 
-Projeto acadêmico desenvolvido em equipe, no primeiro semestre de Ciência da Computação, com foco na organização e documentação técnica da infraestrutura de um Data Center.
+## Competências e Conhecimentos Aplicados
+* **Técnicos:** Redes de Computadores, Organização e Arquitetura de Computadores, Sistemas Operacionais, IoT e Documentação Técnica.
+* **Comportamentais:** Trabalho em equipe, organização e atenção aos detalhes.
 
-O trabalho aborda aspectos relacionados à infraestrutura, segurança física, prevenção de riscos, monitoramento e controle de acesso ao ambiente.
-
-## 🎯 Objetivo
-
-Estruturar a documentação técnica de um ambiente de Data Center, reunindo informações sobre sua infraestrutura e medidas necessárias para garantir a segurança e a organização do ambiente.
-
-## 🛠️ Atividades Desenvolvidas
-
-- Identifiquei e analisei riscos relacionados à infraestrutura e à segurança do ambiente.
-- Documentação de medidas de segurança física, monitoramento e controle de acesso.
-
-## 👨‍💻 Minha Participação
-
-Desenvolvi e analisei soluções referente à segurança do Data Center.
-
-## 📚 Conhecimentos Aplicados
-
-- Infraestrutura de TI
-- Redes de Computadores
-- Documentação Técnica
-- Organização e Arquitetura de Computadores
-- Internet das Coisas(IOT)
-- Sistemas Operacionais
-- Trabalho em Equipe
-- Atenção aos Detalhes
-- Organização 
-- Análise e Prevenção de Riscos
-- Monitoramento e Controle de Acesso
-
-## 📅 Período de Desenvolvimento
-
-Fevereiro de 2025 – Julho de 2025
-
-**Projeto acadêmico desenvolvido em equipe.**
+## Links
+* [Parte da Segurança](https://docs.google.com/document/d/1YPfcAn46-XwXYGeunQuOzbgQxo3Aa2adGHH4pQptwsY/edit?usp=drivesdk)
+* [Documentação Completa](https://drive.google.com/file/d/1On1PCTls3djC4xbRiA9jR46tgdjYmbE0/view?usp=sharing&usp=embed_facebook)
