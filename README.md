@@ -1,6 +1,9 @@
 # 🖥️ Documentação de Data Center – Infraestrutura de TI
 
-Documentação: https://drive.google.com/file/d/1On1PCTls3djC4xbRiA9jR46tgdjYmbE0/view?usp=sharing&usp=embed_facebook
+Parte da Segurança:
+https://docs.google.com/document/d/1YPfcAn46-XwXYGeunQuOzbgQxo3Aa2adGHH4pQptwsY/edit?usp=drivesdk
+
+Documentação Completa: https://drive.google.com/file/d/1On1PCTls3djC4xbRiA9jR46tgdjYmbE0/view?usp=sharing&usp=embed_facebook
 
 ## 📌 Sobre o Projeto
 
@@ -14,13 +17,12 @@ Estruturar a documentação técnica de um ambiente de Data Center, reunindo inf
 
 ## 🛠️ Atividades Desenvolvidas
 
-- Organizei e estruturei toda a documentação técnica do projeto, reunindo e padronizando as informações desenvolvidas pela equipe.
 - Identifiquei e analisei riscos relacionados à infraestrutura e à segurança do ambiente.
 - Documentação de medidas de segurança física, monitoramento e controle de acesso.
 
 ## 👨‍💻 Minha Participação
 
-Organizei e estruturei a documentação técnica completa, além de desenvolver a parte referente à segurança do Data Center.
+Desenvolvi e analisei soluções referente à segurança do Data Center.
 
 ## 📚 Conhecimentos Aplicados
 
